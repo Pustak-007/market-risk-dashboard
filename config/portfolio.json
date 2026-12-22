@@ -1,0 +1,17 @@
+{
+  "name": "Hypothetical multi-asset portfolio",
+  "note": "Hypothetical. Not a real account, fund or client portfolio. Positions were chosen for illustration.",
+  "nav_usd": 10000000,
+  "positions": [
+    {"id": "US_EQ",   "name": "US equities",              "asset_class": "Equity",    "mv_usd": 2500000},
+    {"id": "JP_EQ",   "name": "Japan equities",           "asset_class": "Equity",    "mv_usd": 1200000},
+    {"id": "APXJ_EQ", "name": "Asia Pacific ex-Japan equities", "asset_class": "Equity", "mv_usd": 1000000},
+    {"id": "EU_EQ",   "name": "Europe equities",          "asset_class": "Equity",    "mv_usd": 800000},
+    {"id": "UST2",    "name": "US Treasury 2Y",           "asset_class": "Rates",     "mv_usd": 1000000},
+    {"id": "UST10",   "name": "US Treasury 10Y",          "asset_class": "Rates",     "mv_usd": 2000000},
+    {"id": "BAA",     "name": "US corporate bonds (Baa)", "asset_class": "Credit",    "mv_usd": 1200000},
+    {"id": "BRENT",   "name": "Brent crude oil",          "asset_class": "Commodity", "mv_usd": 300000},
+    {"id": "JPY",     "name": "Long JPY vs USD",          "asset_class": "FX",        "mv_usd": 500000},
+    {"id": "EUR",     "name": "Short EUR vs USD",         "asset_class": "FX",        "mv_usd": -800000}
+  ]
+}

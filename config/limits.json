@@ -1,0 +1,12 @@
+{
+  "warning_at": 0.9,
+  "limits": {
+    "gross_exposure":   {"label": "Gross exposure",            "limit_pct_nav": 150.0},
+    "net_exposure":     {"label": "Net exposure",              "limit_pct_nav": 110.0},
+    "single_position":  {"label": "Largest single position",   "limit_pct_nav": 30.0},
+    "equity_exposure":  {"label": "Net equity exposure",       "limit_pct_nav": 60.0},
+    "var_99_1d":        {"label": "1-day 99% VaR (historical)","limit_pct_nav": 1.25},
+    "es_99_1d":         {"label": "1-day 99% ES (historical)", "limit_pct_nav": 1.75},
+    "stress_loss":      {"label": "Worst historical stress loss", "limit_pct_nav": 15.0}
+  }
+}

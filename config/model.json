@@ -1,0 +1,21 @@
+{
+  "start_date": "2005-01-03",
+  "confidence": 0.99,
+  "window_days": 500,
+  "ewma_lambda": 0.94,
+  "mc_paths": 100000,
+  "mc_paths_backtest": 20000,
+  "mc_t_dof": 5,
+  "seed": 20261030,
+  "stress_windows": {
+    "gfc_2008":   {"label": "2008 crisis (Lehman)", "start": "2008-09-12", "end": "2008-11-20"},
+    "covid_2020": {"label": "March 2020 (COVID-19)", "start": "2020-02-19", "end": "2020-03-23"},
+    "rates_2022": {"label": "2022 rate shock", "start": "2022-01-03", "end": "2022-10-14"}
+  },
+  "custom_shocks": {
+    "equity_crash": {"label": "Equity crash", "equity_pct": -20, "rates_bp": -50, "credit_bp": 150, "oil_pct": -25, "usd_pct": 3},
+    "rates_up":     {"label": "Rates +100bp", "equity_pct": 0, "rates_bp": 100, "credit_bp": 0, "oil_pct": 0, "usd_pct": 0},
+    "credit_wide":  {"label": "Credit +200bp", "equity_pct": 0, "rates_bp": 0, "credit_bp": 200, "oil_pct": 0, "usd_pct": 0},
+    "stagflation":  {"label": "Stagflation: stocks and bonds fall", "equity_pct": -15, "rates_bp": 150, "credit_bp": 100, "oil_pct": 40, "usd_pct": 5}
+  }
+}
