@@ -1,0 +1,11 @@
+{
+  "name": "market-risk-dashboard-frontend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/main.jsx --bundle --minify --jsx=automatic --target=es2020 --legal-comments=inline --outfile=app.js",
+    "test": "node --test src/pricing.test.mjs"
+  },
+  "dependencies": {"react": "^19.0.0", "react-dom": "^19.0.0"},
+  "devDependencies": {"esbuild": "^0.25.0"}
+}
